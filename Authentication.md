@@ -15,3 +15,11 @@ Berikut hasil response yang berhasil:
     }
 }
 ````
+
+Untuk melakukakan logout cukup dengan mengirimkan token pada route `/logout`
+Berikut hasil response logout:
+```` json
+{
+    "message": "Logout successfully"
+}
+````
