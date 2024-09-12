@@ -1,7 +1,8 @@
 # SPM API Documentation
 
 ### Overview
-* Introduction
+* [Introduction](https://github.com/azzaaass/spm_api/wiki/Introduction)
   * Allowed HTTP
   * Params
-* Routing
+* [Routing](https://github.com/azzaaass/spm_api/wiki/Routing)
+* [Authentication](https://github.com/azzaaass/spm_api/wiki/Authentication)
