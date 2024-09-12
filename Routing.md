@@ -1,5 +1,7 @@
 ## Daftar roting
-Routing berikut hanya dapat diakses dengan auth dan role admin/prodi
+* `/login`
+
+Routing berikut hanya dapat diakses dengan auth
 
 * `/penelitian`
 * `/penelitianDosen`
@@ -12,3 +14,4 @@ Routing berikut hanya dapat diakses dengan auth dan role admin/prodi
 * `/pengabdianMahasiswa`
 * `/prestasi`
 * `/prestasiMahasiswa`
+* `/logout`
