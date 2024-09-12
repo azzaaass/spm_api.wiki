@@ -13,12 +13,12 @@
 `DELETE` , `/penelitian/{penelitian}` : Menghapus data penelitian <br>
 
 ## Params
-### Searching
+### Searching (Optional)
 `s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table Penelitian, Pengabdian dan Prestasi yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
 
 `s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
 
-### Sorting
+### Sorting (Optional)
 `sort_table` : Digunakan untuk menentukan nama kolom yang akan disorting.
 
 `sort` : Digunakan untuk mangatur tipe sorting, apakah `asc` atau `desc`. Jika tidak diisi by default adalah `asc`
