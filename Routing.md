@@ -1,20 +1,34 @@
-## Daftar roting
+## Daftar Routing
 * `/login`
 
 Routing berikut hanya dapat diakses dengan auth
 
-* `/penelitian`
-* `/penelitianDosen`
-* `/penelitianMahasiswa`
-* `/mahasiswa`
-* `/dosen`
-* `/historyJabatan`
-* `/pengabdian`
-* `/pengabdianDosen`
-* `/pengabdianMahasiswa`
-* `/prestasi`
-* `/prestasiMahasiswa`
-* `/logout`
+* `/logout` : `POST`
+* `/penelitian` : `GET` , `POST` , `PUT`
+* `/penelitianDosen` : `GET` , `POST` , `PUT`
+* `/penelitianMahasiswa` : `GET` , `POST` , `PUT`
+* `/mahasiswa` : `GET` , `POST` , `PUT`
+* `/dosen` : `GET` , `POST` , `PUT`
+* `/historyJabatan` : `GET` , `POST` , `PUT`
+* `/pengabdian` : `GET` , `POST` , `PUT`
+* `/pengabdianDosen` : `GET` , `POST` , `PUT`
+* `/pengabdianMahasiswa` : `GET` , `POST` , `PUT`
+* `/prestasi` : `GET` , `POST` , `PUT`
+* `/prestasiMahasiswa` : `GET` , `POST` , `PUT`
 
-(soon) Roting berikut hanya dapat diakses dengan auth dan role admin
-* `Register`
+
+Roting berikut hanya dapat diakses dengan auth dan role admin
+* `/register` : `POST` (soon)
+* `/penelitian` : `DELETE`
+* `/penelitianDosen` : `DELETE`
+* `/penelitianMahasiswa` : `DELETE`
+* `/mahasiswa` : `DELETE`
+* `/dosen` : `DELETE`
+* `/historyJabatan` : `DELETE`
+* `/pengabdian` : `DELETE`
+* `/pengabdianDosen` : `DELETE`
+* `/pengabdianMahasiswa` : `DELETE`
+* `/prestasi` : `DELETE`
+* `/prestasiMahasiswa` : `DELETE`
+
+
