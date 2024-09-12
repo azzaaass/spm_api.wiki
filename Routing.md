@@ -1,3 +1,6 @@
+## Url
+`/api/v1/{routeName}`
+
 ## Daftar Routing
 * `/login`
 
