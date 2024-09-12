@@ -14,7 +14,7 @@
 
 ## Params
 ### Searching (Optional)
-`s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table Penelitian, Pengabdian dan Prestasi yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
+`s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table **_Penelitian, Pengabdian dan Prestasi_** yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
 
 `s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
 
