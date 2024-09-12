@@ -1,1 +1,1 @@
-magang spm 2024 | Baihaqi ilmi | Krisvanny A | Zumar N
+magang spm 2024
