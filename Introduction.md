@@ -1,6 +1,3 @@
-## Url
-`/api/v1/{routeName}`
-
 ## Allowed HTTP request
 
 `GET` : Mengambil data <br>
