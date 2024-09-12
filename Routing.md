@@ -15,3 +15,6 @@ Routing berikut hanya dapat diakses dengan auth
 * `/prestasi`
 * `/prestasiMahasiswa`
 * `/logout`
+
+(soon) Roting berikut hanya dapat diakses dengan auth dan role admin
+* `Register`
