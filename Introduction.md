@@ -27,3 +27,13 @@
 `per_page` : Diguanakan untuk menentukan jumlah data yang ingin ditampilkan dalam sekali request. By default adalah 20.
 
 `page` : Digunakan untuk melakukan navigasi halaman pagination.
+
+```` json
+// data meta pagination
+"meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 20,
+    "total": 1
+}
+````
