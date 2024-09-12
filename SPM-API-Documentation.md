@@ -1,5 +1,3 @@
-# SPM API Documentation
-
 ### Overview
 * [Introduction](https://github.com/azzaaass/spm_api/wiki/Introduction)
   * [Allowed HTTP](https://github.com/azzaaass/spm_api/wiki/Introduction#allowed-http-request)
