@@ -1,1 +1,8 @@
-etes
+## Daftar roting
+
+* `/penelitian`
+* ``
+* ``
+* ``
+* ``
+* ``
