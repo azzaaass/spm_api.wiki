@@ -1,3 +1,6 @@
+## Url
+`/api/v1/..`
+
 ## Allowed HTTP request
 
 `GET` : Mengambil data <br>
