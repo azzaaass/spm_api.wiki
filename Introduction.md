@@ -1,0 +1,29 @@
+## Allowed HTTP request
+
+`GET` : Mengambil data <br>
+`POST` : Menambahkan data <br>
+`PUT` : Mengupdate data <br>
+`DELETE` : Menghapus data <br>
+
+### Example
+`GET` , `/penelitian` : Mengambil semua data penelitian <br>
+`POST` , `/penelitian/{penelitian}` : Menambahkan data penelitian <br>
+`GET` , `/penelitian/{penelitian}` : Mengambil satu data berdasarkan primary key <br>
+`PUT` , `/penelitian/{penelitian}` : Megupdate data penelitian <br>
+`DELETE` , `/penelitian/{penelitian}` : Menghapus data penelitian <br>
+
+## Params
+### Searching
+`s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table Penelitian, Pengabdian dan Prestasi yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
+
+`s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
+
+### Sorting
+`sort_table` : Digunakan untuk menentukan nama kolom yang akan disorting.
+
+`sort` : Digunakan untuk mangatur tipe sorting, apakah `asc` atau `desc`. Jika tidak diisi by default adalah `asc`
+
+### Pagination (Optional)
+`per_page` : Diguanakan untuk menentukan jumlah data yang ingin ditampilkan dalam sekali request. By default adalah 20.
+
+`page` : Digunakan untuk melakukan navigasi halaman pagination.
