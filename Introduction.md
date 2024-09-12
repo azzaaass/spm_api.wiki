@@ -3,7 +3,7 @@
 `GET` : Mengambil data <br>
 `POST` : Menambahkan data <br>
 `PUT` : Mengupdate data <br>
-`DELETE` : Menghapus data (khusu role:admin) <br>
+`DELETE` : Menghapus data _(khusus role:admin)_ <br>
 
 ### Example
 `GET` , `/penelitian` : Mengambil semua data penelitian <br>
