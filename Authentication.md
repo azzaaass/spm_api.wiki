@@ -4,7 +4,7 @@ Untuk melakukan autentikasi, kirimkan email dan password sebagai body form pada 
 
 ![image](https://github.com/user-attachments/assets/7d31b586-b88c-4208-828c-f7c935b3372f)
 
-* gunakan `Accept: application/json` agar selalu mendapatkan respon json
+* gunakan header `Accept: application/json` agar selalu mendapatkan respon json
 
 Server akan mengirimkan respons dalam format JSON yang berisi token [(Bearer Token)](https://learning.postman.com/docs/sending-requests/authorization/authorization-types/#bearer-token) dan status role sebagai umpan balik autentikasi.
 
