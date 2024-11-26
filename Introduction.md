@@ -12,11 +12,20 @@
 `PUT` , `/penelitian/{penelitian}` : Megupdate data penelitian <br>
 `DELETE` , `/penelitian/{penelitian}` : Menghapus data penelitian <br>
 
+contoh request get penelitian (_akan menampilkan semua data penelitian_)
+
+![image](https://github.com/user-attachments/assets/aa32992b-b301-4601-89d2-a4d54ae537b0)
+
+
 ## Params
 ### Searching (Optional)
 `s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table **_Penelitian, Pengabdian dan Prestasi_** yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
 
 `s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
+
+contoh request searching ()
+
+![image](https://github.com/user-attachments/assets/7e361947-2aad-4967-87a2-c7361aa3c4c0)
 
 ### Sorting (Optional)
 `sort_table` : Digunakan untuk menentukan nama kolom yang akan disorting.
