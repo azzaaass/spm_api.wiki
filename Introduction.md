@@ -23,7 +23,7 @@ contoh request get penelitian (_akan menampilkan semua data penelitian_)
 
 `s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
 
-contoh request searching ()
+contoh request searching (`/api/v1/penelitian?s_table=no_sk&s=123`)
 
 ![image](https://github.com/user-attachments/assets/7e361947-2aad-4967-87a2-c7361aa3c4c0)
 
@@ -31,6 +31,8 @@ contoh request searching ()
 `sort_table` : Digunakan untuk menentukan nama kolom yang akan disorting.
 
 `sort` : Digunakan untuk mangatur tipe sorting, apakah `asc` atau `desc`. Jika tidak diisi by default adalah `asc`
+
+Contoh request sorting (`/api/v1/penelitian?sort_table=no_sk&sort=desc`)
 
 ### Pagination (Optional)
 `per_page` : Diguanakan untuk menentukan jumlah data yang ingin ditampilkan dalam sekali request. By default adalah 20.
@@ -46,3 +48,12 @@ contoh request searching ()
     "total": 1
 }
 ````
+contoh reqeust pagination (`/v1/penelitian?per_page=20&page=4`)
+![image](https://github.com/user-attachments/assets/9b7fc282-35c5-45f3-b24e-974fc3eba5ce)
+
+### Combine params
+Parameters dapat digunakan bersama untuk mendapatkan data yang diinginkan. Contoh ketika ingin medapatkan data ketua penelitian (dosen atau mahasiswa) yang diurutkan secara ascending berdasarkan (nip / nim), maka dapat menggunakan parameter berikut
+
+`/api/v1/penelitianDosen?s_table=flag&s=1&sort_table=nip_dosen&sort=desc`
+
+`/api/v1/penelitianMahasiswa?s_table=flag&s=1&sort_table=nim_mahasiswa&sort=desc`
