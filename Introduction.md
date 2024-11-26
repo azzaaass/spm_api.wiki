@@ -49,6 +49,7 @@ Contoh request sorting (`/api/v1/penelitian?sort_table=no_sk&sort=desc`)
 }
 ````
 contoh reqeust pagination (`/v1/penelitian?per_page=20&page=4`)
+
 ![image](https://github.com/user-attachments/assets/9b7fc282-35c5-45f3-b24e-974fc3eba5ce)
 
 ### Combine params
