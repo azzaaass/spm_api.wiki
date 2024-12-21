@@ -27,8 +27,9 @@ contoh request searching (`/api/v1/penelitian?s_table=no_sk&s=123`)
 
 ![image](https://github.com/user-attachments/assets/7e361947-2aad-4967-87a2-c7361aa3c4c0)
 
-`s_like` : Digunakan untuk melakaukan searching secara non eksplisit. bertipe `boolean`.
-secara default searching yang dilakukan oleh `s` adalah eksplisit, searching ini cocok digunakan untuk menjadi id, namun kurang jika digunakan mencari nama.
+`s_like` : Digunakan untuk melakaukan searching secara non eksplisit. bertipe `boolean`, secara default adalah false kecuali untuk table **_Penelitian, Pengabdian dan Prestasi_**.
+
+Ketika bernilai false (default) searching yang dilakukan oleh `s` adalah eksplisit, searching ini cocok digunakan untuk menjadi id, namun kurang jika digunakan mencari nama.
 
 contoh request searching like (`http://127.0.0.1:8000/api/v1/mahasiswa?s_table=name&s=baihaqi il&s_like=true`)
 
