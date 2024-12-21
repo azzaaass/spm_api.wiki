@@ -21,6 +21,10 @@ contoh request get penelitian (_akan menampilkan semua data penelitian_)
 ### Searching (Optional)
 `s_table` : Digunakan untuk menentukan nama kolom yang akan disearching, by default adalah ID, kecuali untuk table **_Penelitian, Pengabdian dan Prestasi_** yang by default akan melakukan searching pada keseluruhan kolom didalam tabel.
 
+pada route berikut `penelitian` | `pengabdian` | `prestasi` memiliki fitur khusus untuk searching nama ketua dan prodi (ketua adalah acuan dari pemilik dokumen). 
+<br>nama ketua : `ketua_name` <br>
+nama prodi : `ketua_prodi`
+
 `s` : Digunakan untuk mencari data didalam kolom yang telah ditentukan oleh `S_table`.
 
 contoh request searching (`/api/v1/penelitian?s_table=no_sk&s=123`)
