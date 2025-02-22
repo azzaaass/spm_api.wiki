@@ -1,5 +1,5 @@
 ## Url
-`/api/v1/{routeName}`
+`/end/api/v1/{routeName}`
 
 ## Daftar Routing
 * `/login`
